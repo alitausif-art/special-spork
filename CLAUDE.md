@@ -1,6 +1,6 @@
 # CLAUDE.md - AI Assistant Guide for special-spork
 
-_Last updated: 2026-06-13_
+_Last updated: 2026-12-19_
 
 This document orients AI assistants (and humans) working in this repository.
 **Keep it honest and current**: update it whenever the project's structure,
@@ -9,9 +9,14 @@ stack, or conventions change. An out-of-date guide is worse than none.
 ## Repository Overview
 
 **Project:** special-spork
-**Status:** Empty / pre-scaffold — the repository currently contains only this
-guide and a placeholder `README.md`. No source code, build system, language, or
-dependencies have been chosen yet.
+**Status:** Asset host — the `quran-ayat` branch holds pictures of Quran ayat
+(`ayat/`) that a personal iPhone widget loads by the tag `ayat-v1`, and the
+Python scripts that drew them (`tools/`). `main` is still empty / pre-scaffold:
+no application code, build system, or dependencies have been chosen yet.
+
+**Do not move or delete the tag `ayat-v1`, and do not rename files under
+`ayat/`:** the widget's pictures would stop loading. Publish changed pictures
+under a new tag (`ayat-v2`, ...).
 
 Because there is no code to describe yet, most of the sections below are
 **conventions and a foundation to build on**, not documentation of existing
@@ -21,15 +26,18 @@ relevant decision is made.
 ## Current Repository State
 
 ```
-special-spork/
+special-spork/        (branch quran-ayat; main has only the first two files)
 ├── CLAUDE.md     # This file — AI assistant guidance
-└── README.md     # Project placeholder ("# special-spork")
+├── README.md     # What the pictures are and how they were made
+├── ayat/         # PNG pictures of ayat by size (m24, m21, m18, s20, s18) and manifest.json
+└── tools/        # Python scripts that fetched the text and drew the pictures
 ```
 
 - **Default branch:** `main`
 - **Remote:** `alitausif-art/special-spork`
 - There is no application code, package manifest, lockfile, or CI configuration
-  in the repository at this time.
+  in the repository at this time. The scripts in `tools/` need Pillow (with
+  raqm), fontTools and the font named in `README.md`, which is not included.
 
 > If you are reading this and the tree above no longer matches reality, the
 > project has grown — update this file (structure, stack, build/test commands,
