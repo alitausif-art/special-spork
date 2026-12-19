@@ -16,7 +16,7 @@ application code, build system, or dependencies have been chosen yet.
 
 **Do not delete, squash, rebase or force-push the `quran-ayat` branch, and do
 not rename files under `ayat/`:** the widget addresses the pictures by commit id
-(`10e44f77123116f8286d65ddbcd88cfaea3fae96`), so they would stop loading. If the
+(`1c917e5ec6c5a780112833f11cf4dfe3af395272`), so they would stop loading. If the
 branch is ever merged, use a merge commit. Publish changed pictures in a new
 commit and point the widget at it.
 
@@ -31,7 +31,7 @@ relevant decision is made.
 special-spork/        (branch quran-ayat; main has only the first two files)
 ├── CLAUDE.md     # This file — AI assistant guidance
 ├── README.md     # What the pictures are and how they were made
-├── ayat/         # PNG pictures of ayat by size (m24, m21, m18, s20, s18) and manifest.json
+├── ayat/         # PNG pictures of ayat by size (m28, m24, m21, m18, s20, s18) and manifest.json
 └── tools/        # Python scripts that fetched the text and drew the pictures
 ```
 

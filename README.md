@@ -7,12 +7,12 @@ redraw the Arabic in another script.
 ## What is here
 
 - `ayat/<class><size>/<surah>-<ayah>.png` — one ayah per file, white on a clear ground, at 3x pixels.
-  - `m24`, `m21`, `m18`: 302 pt wide (906 px), type size 24, 21 and 18 pt.
+  - `m28`, `m24`, `m21`, `m18`: 302 pt wide (906 px), type size 28, 24, 21 and 18 pt.
   - `s20`, `s18`: 122 pt wide (366 px), for the small widget; only the shortest ayat.
 - `ayat/manifest.json` — pixel size and line count of every picture.
 - `tools/` — the Python scripts that fetched the text and drew the pictures.
 
-The widget loads the files from commit `10e44f7` of the `quran-ayat` branch. Please keep that branch as
+The widget loads the files from commit `1c917e5` of the `quran-ayat` branch. Please keep that branch as
 it is (no delete, squash, rebase or force-push) and keep the file names; changed pictures should go out
 in a new commit, with the widget pointed at it.
 
