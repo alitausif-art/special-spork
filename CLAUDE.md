@@ -10,13 +10,15 @@ stack, or conventions change. An out-of-date guide is worse than none.
 
 **Project:** special-spork
 **Status:** Asset host — the `quran-ayat` branch holds pictures of Quran ayat
-(`ayat/`) that a personal iPhone widget loads by the tag `ayat-v1`, and the
-Python scripts that drew them (`tools/`). `main` is still empty / pre-scaffold:
-no application code, build system, or dependencies have been chosen yet.
+(`ayat/`) that a personal iPhone widget loads by commit id, and the Python
+scripts that drew them (`tools/`). `main` is still empty / pre-scaffold: no
+application code, build system, or dependencies have been chosen yet.
 
-**Do not move or delete the tag `ayat-v1`, and do not rename files under
-`ayat/`:** the widget's pictures would stop loading. Publish changed pictures
-under a new tag (`ayat-v2`, ...).
+**Do not delete, squash, rebase or force-push the `quran-ayat` branch, and do
+not rename files under `ayat/`:** the widget addresses the pictures by commit id
+(`10e44f77123116f8286d65ddbcd88cfaea3fae96`), so they would stop loading. If the
+branch is ever merged, use a merge commit. Publish changed pictures in a new
+commit and point the widget at it.
 
 Because there is no code to describe yet, most of the sections below are
 **conventions and a foundation to build on**, not documentation of existing

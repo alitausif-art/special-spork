@@ -12,8 +12,9 @@ redraw the Arabic in another script.
 - `ayat/manifest.json` — pixel size and line count of every picture.
 - `tools/` — the Python scripts that fetched the text and drew the pictures.
 
-The widget loads the files by the tag `ayat-v1`. Please keep that tag and the file names; changed
-pictures should go out under a new tag.
+The widget loads the files from commit `10e44f7` of the `quran-ayat` branch. Please keep that branch as
+it is (no delete, squash, rebase or force-push) and keep the file names; changed pictures should go out
+in a new commit, with the widget pointed at it.
 
 ## How the pictures were made
 
