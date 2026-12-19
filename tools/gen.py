@@ -11,7 +11,7 @@ import qrender as Q
 
 font_path, meta_path, qdc_path, out = sys.argv[1:5]
 PITCH = 1.7
-CLASSES = [("m", 302, [24, 21, 18], 356), ("s", 122, [20, 18], 62)]   # name, width pt, sizes pt, tallest useful height pt
+CLASSES = [("m", 302, [28, 24, 21, 18], 356), ("s", 122, [20, 18], 62)]   # name, width pt, sizes pt, tallest useful height pt
 S = Q.SCALE
 
 meta = json.load(open(meta_path, encoding="utf-8"))
@@ -96,6 +96,7 @@ def sheets(tag, scale, cols, max_h):
         sheet.save(p)
         print("sheet", p, sheet.size, len(page))
 
+sheets("m28", 0.5, 2, 1900)
 sheets("m24", 0.5, 2, 1900)
 sheets("m18", 0.5, 2, 1900)
 sheets("s18", 1.0, 3, 700)
