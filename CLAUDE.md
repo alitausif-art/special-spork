@@ -16,7 +16,7 @@ application code, build system, or dependencies have been chosen yet.
 
 **Do not delete, squash, rebase or force-push the `quran-ayat` branch, and do
 not rename files under `ayat/`:** the widget addresses the pictures by commit id
-(`1c917e5ec6c5a780112833f11cf4dfe3af395272`), so they would stop loading. If the
+(`4e3522a2952ffbe97b305021bc67970649909121`), so they would stop loading. If the
 branch is ever merged, use a merge commit. Publish changed pictures in a new
 commit and point the widget at it.
 
