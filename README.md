@@ -9,6 +9,7 @@ redraw the Arabic in another script.
 - `ayat/<class><size>/<surah>-<ayah>.png` — one ayah per file, white on a clear ground, at 3x pixels.
   - `m28`, `m24`, `m21`, `m18`: 302 pt wide (906 px), type size 28, 24, 21 and 18 pt.
   - `s20`, `s18`: 122 pt wide (366 px), for the small widget; only the shortest ayat.
+  - `s13`: 122 pt wide (366 px), type size 13 pt, every ayah, so the small widget (and CarPlay) can show more ayat.
 - `ayat/manifest.json` — pixel size and line count of every picture.
 - `tools/` — the Python scripts that fetched the text and drew the pictures.
 

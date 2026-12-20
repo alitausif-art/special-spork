@@ -31,7 +31,7 @@ relevant decision is made.
 special-spork/        (branch quran-ayat; main has only the first two files)
 ├── CLAUDE.md     # This file — AI assistant guidance
 ├── README.md     # What the pictures are and how they were made
-├── ayat/         # PNG pictures of ayat by size (m28, m24, m21, m18, s20, s18) and manifest.json
+├── ayat/         # PNG pictures of ayat by size (m28, m24, m21, m18, s20, s18, s13) and manifest.json
 └── tools/        # Python scripts that fetched the text and drew the pictures
 ```
 
